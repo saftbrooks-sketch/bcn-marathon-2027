@@ -238,7 +238,7 @@ function editView() {
   </section>
   <section class="panel">
     <h2>Paces</h2>
-    <p class="muted">Recalibrate after the 5K (19 Dec) and 10K (31 Jan). Format like <code>7:00-7:10/mi</code>; km is worked out for you.</p>
+    <p class="muted">Recalibrate after the 5K (22 Dec) and 10K (31 Jan). Format like <code>7:00-7:10/mi</code>; km is worked out for you.</p>
     ${paces}
     <div class="row"><button class="btn primary" id="p-save">Save paces</button></div>
   </section>

@@ -35,7 +35,7 @@ Everything reads `plan.json`, so **one edit, committed on GitHub, updates the pa
 
 Or use the app's **Edit** screen. Change the day and tap **Save day**, which takes effect instantly on that device. Then tap **Export plan.json**, which copies the whole merged plan, and paste it over `plan.json` in the GitHub editor so it reaches everywhere.
 
-### Change paces after a time trial (5K on 19 Dec, 10K on 31 Jan)
+### Change paces after a time trial (5K on 22 Dec, 10K on 31 Jan)
 Edit the `"paces"` block at the top of `plan.json`:
 ```json
 "paces": {
