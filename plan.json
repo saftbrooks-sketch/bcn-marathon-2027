@@ -14,7 +14,7 @@
     "fartlek_on": "6:45-7:05/mi, float ~8:30"
   },
   "weeks": [
-    {"week": 1, "start": "2026-12-07", "phase": "Base", "focus": "Settle into 5 days", "miles": 34},
+    {"week": 1, "start": "2026-12-07", "phase": "Base", "focus": "Post-race recovery, ease back in", "miles": 26},
     {"week": 2, "start": "2026-12-14", "phase": "Base", "focus": "5K checkpoint", "miles": 36},
     {"week": 3, "start": "2026-12-21", "phase": "Build", "focus": "Kenyan fartlek + first MP", "miles": 41},
     {"week": 4, "start": "2026-12-28", "phase": "Cutback", "focus": "Absorb (holiday week)", "miles": 34},
@@ -30,13 +30,13 @@
     {"week": 14, "start": "2027-03-08", "phase": "Race", "focus": "Race week", "miles": 45.2}
   ],
   "days": [
-    {"type": "rest", "miles": 0, "title": "Rest + strength", "details": "25 min strength and mobility (The Running Channel routine): squats, lunges, calf raises, glute bridges, planks, hip mobility", "date": "2026-12-07", "week": 1, "phase": "Base"},
-    {"type": "fartlek", "miles": 6, "title": "Kenyan fartlek 8 x 1 min", "details": "2 mi warm-up, 8 x 1 min on (6:45-7:05) / 1 min float (~8:30), cool down to 6 mi", "date": "2026-12-08", "week": 1, "phase": "Base"},
-    {"type": "easy", "miles": 6, "title": "General aerobic 6", "details": "Easy 8:40-9:20", "date": "2026-12-09", "week": 1, "phase": "Base"},
-    {"type": "threshold", "miles": 6, "title": "Threshold 2 x 10 min", "details": "2 mi warm-up, 2 x 10 min @ T (7:00-7:10) with 2 min jog, cool down", "date": "2026-12-10", "week": 1, "phase": "Base"},
-    {"type": "bike", "miles": 0, "title": "Optional easy bike or rest", "details": "45-60 min easy aerobic spin, conversational. Or full rest", "date": "2026-12-11", "week": 1, "phase": "Base"},
+    {"type": "rest", "miles": 0, "title": "Rest + gentle mobility", "details": "Day after the race: no running, no strength. 20-30 min easy walk, 10-15 min foam rolling and light mobility (calves, quads, hips). Hydrate, eat well, sleep", "date": "2026-12-07", "week": 1, "phase": "Base"},
+    {"type": "recovery", "miles": 3, "title": "Shakeout 3", "details": "Very easy 3 mi, 9:45-10:15 or slower, purely to loosen the legs. Walk breaks are fine. Stop at 2 if anything feels sharp. Then 10 min mobility", "date": "2026-12-08", "week": 1, "phase": "Base"},
+    {"type": "recovery", "miles": 4, "title": "Recovery 4 + strides", "details": "Easy 4 mi, 9:15-9:45, conversational. Then 4 x 15 s relaxed strides only if the legs feel normal. Check-in: still stiff? Make tomorrow easy 5 instead of the fartlek", "date": "2026-12-09", "week": 1, "phase": "Base"},
+    {"type": "fartlek", "miles": 5, "title": "Light fartlek 6 x 1 min", "details": "First quality since the race, kept gentle: 2 mi warm-up, 6 x 1 min on (6:50-7:10) / 1 min float (~8:30), cool down to 5 mi. If anything still aches, run it as easy 5", "date": "2026-12-10", "week": 1, "phase": "Base"},
+    {"type": "bike", "miles": 0, "title": "Optional easy bike or rest", "details": "45-60 min easy aerobic spin, conversational. Or full rest. Light bodyweight strength (20 min) if the legs feel recovered", "date": "2026-12-11", "week": 1, "phase": "Base"},
     {"type": "recovery", "miles": 4, "title": "Recovery 4 + strides", "details": "9:15-9:45, then 6 x 20 s strides", "date": "2026-12-12", "week": 1, "phase": "Base"},
-    {"type": "long", "miles": 12, "title": "Long run 12", "details": "Easy 8:40-9:20", "date": "2026-12-13", "week": 1, "phase": "Base"},
+    {"type": "long", "miles": 10, "title": "Long run 10", "details": "Relaxed 10 mi, 9:00-9:30. No pace pressure. Back to the full plan from Monday", "date": "2026-12-13", "week": 1, "phase": "Base"},
     {"type": "rest", "miles": 0, "title": "Rest + strength", "details": "25 min strength and mobility (The Running Channel routine): squats, lunges, calf raises, glute bridges, planks, hip mobility", "date": "2026-12-14", "week": 2, "phase": "Base"},
     {"type": "intervals", "miles": 7, "title": "4 x 1000 m", "details": "2 mi warm-up, 4 x 1000 m @ 5K effort (6:30-6:40) with 2 min jog, cool down", "date": "2026-12-15", "week": 2, "phase": "Base"},
     {"type": "easy", "miles": 7, "title": "General aerobic 7", "details": "Easy 8:40-9:20", "date": "2026-12-16", "week": 2, "phase": "Base"},
