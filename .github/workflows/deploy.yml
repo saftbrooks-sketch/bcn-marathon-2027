@@ -16,14 +16,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: main        # always build the latest main (also on re-runs)
           fetch-depth: 0
 
       - uses: actions/setup-python@v7
@@ -60,11 +58,25 @@ jobs:
           fi
 
       - name: Version the service worker cache
-        run: sed -i "s/const VERSION = 'dev';/const VERSION = '${GITHUB_SHA::7}';/" sw.js
+        run: sed -i "s/const VERSION = 'dev';/const VERSION = '$(git rev-parse --short=7 HEAD)';/" sw.js
 
       - uses: actions/upload-pages-artifact@v5
         with:
           path: .
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # GitHub sometimes can't see a just-uploaded artifact yet; wait and try once more.
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
