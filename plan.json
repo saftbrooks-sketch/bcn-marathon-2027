@@ -31,7 +31,7 @@
   ],
   "days": [
     {"type": "rest", "miles": 0, "title": "Rest + strength", "details": "25 min strength and mobility (The Running Channel routine): squats, lunges, calf raises, glute bridges, planks, hip mobility", "date": "2026-12-07", "week": 1, "phase": "Base"},
-    {"type": "fartlek", "miles": 6, "title": "Kenyan fartlek 8 x 1 min", "details": "2 mi warm-up, 8 x 1 min on (6:45-7:05) / 1 min float (~8:30), cool down to 6 mi. [TEST EDIT]", "date": "2026-12-08", "week": 1, "phase": "Base"},
+    {"type": "fartlek", "miles": 6, "title": "Kenyan fartlek 8 x 1 min", "details": "2 mi warm-up, 8 x 1 min on (6:45-7:05) / 1 min float (~8:30), cool down to 6 mi", "date": "2026-12-08", "week": 1, "phase": "Base"},
     {"type": "easy", "miles": 6, "title": "General aerobic 6", "details": "Easy 8:40-9:20", "date": "2026-12-09", "week": 1, "phase": "Base"},
     {"type": "threshold", "miles": 6, "title": "Threshold 2 x 10 min", "details": "2 mi warm-up, 2 x 10 min @ T (7:00-7:10) with 2 min jog, cool down", "date": "2026-12-10", "week": 1, "phase": "Base"},
     {"type": "bike", "miles": 0, "title": "Optional easy bike or rest", "details": "45-60 min easy aerobic spin, conversational. Or full rest", "date": "2026-12-11", "week": 1, "phase": "Base"},
