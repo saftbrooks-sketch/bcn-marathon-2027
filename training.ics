@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:2026-12-07@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Rest + gentle mobility
@@ -24,7 +24,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Shakeout 3 · 3 mi
@@ -39,7 +39,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-08
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Recovery 4 + strides · 4 mi
@@ -54,7 +54,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-09
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Light fartlek 6 x 1 min · 5 mi
@@ -69,7 +69,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-10
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Optional easy bike or rest
@@ -83,7 +83,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Recovery 4 + strides · 4 mi
@@ -96,7 +96,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-12
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Long run 10 · 10 mi
@@ -110,7 +110,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-13
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Rest + strength
@@ -124,7 +124,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-14
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:4 x 1000 m · 7 mi
@@ -138,7 +138,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-15
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:General aerobic 7 · 7 mi
@@ -151,7 +151,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-16
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Easy 5 + strides · 5 mi
@@ -164,7 +164,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-17
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Optional easy bike or rest
@@ -177,7 +177,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-18
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:General aerobic 6 + strides · 6 mi
@@ -190,7 +190,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-19
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Long run 11 · 11 mi
@@ -203,7 +203,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-20
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Rest + mobility
@@ -216,7 +216,7 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-21
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:5K TIME TRIAL: 20:49 · 6 mi
@@ -231,34 +231,34 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-22
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Medium-long 8 · 8 mi
-DESCRIPTION:Easy 8:40-9:20. Truly easy so tomorrow can be hard\nEasy: 8:40-
- 9:20/mi\nWeek 3 · Build · 5K checkpoint\, then push\nhttps://saftbrooks-
- sketch.github.io/bcn-marathon-2027/#day=2026-12-23
+DESCRIPTION:Shoe: Nike Zoom Fly 5. Easy 8:40-9:20. Truly easy so tomorrow c
+ an be hard\nEasy: 8:40-9:20/mi\nWeek 3 · Build · 5K checkpoint\, then pu
+ sh\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-23
 CATEGORIES:medium-long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-23
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Threshold 4 mi · 7 mi
-DESCRIPTION:2 mi warm-up\, 4 mi continuous @ T\, 1 mi cool down. First mile
-  at 7:10 by the watch\, then work down towards 7:00\nThreshold (T): 7:00-7
- :10/mi\nWeek 3 · Build · 5K checkpoint\, then push\nhttps://saftbrooks-s
- ketch.github.io/bcn-marathon-2027/#day=2026-12-24
+DESCRIPTION:Shoe: Adidas Evo SL. 2 mi warm-up\, 4 mi continuous @ T\, 1 mi 
+ cool down. First mile at 7:10 by the watch\, then work down towards 7:00\n
+ Threshold (T): 7:00-7:10/mi\nWeek 3 · Build · 5K checkpoint\, then push\
+ nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-24
 CATEGORIES:threshold
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-24
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Easy bike or rest
@@ -271,34 +271,34 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-25
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Recovery 5 + strides · 5 mi
-DESCRIPTION:9:15-9:45\, 6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 3 ·
-  Build · 5K checkpoint\, then push\nhttps://saftbrooks-sketch.github.io/b
- cn-marathon-2027/#day=2026-12-26
+DESCRIPTION:Shoe: NB Rebel. 9:15-9:45\, 6 x 20 s strides\nRecovery: 9:15-9:
+ 45/mi\nWeek 3 · Build · 5K checkpoint\, then push\nhttps://saftbrooks-sk
+ etch.github.io/bcn-marathon-2027/#day=2026-12-26
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-26
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Long run 14\, last 4 @ MP · 14 mi
-DESCRIPTION:10 easy\, finish 4 mi @ MP by the watch. Take a gel around 40 a
- nd 70 min\nEasy: 8:40-9:20/mi\nMarathon pace (MP): 7:35/mi (7:26 if 10K <=
-  41:30)\nWeek 3 · Build · 5K checkpoint\, then push\nhttps://saftbrooks-
- sketch.github.io/bcn-marathon-2027/#day=2026-12-27
+DESCRIPTION:Shoe: NB SC Trainer. 10 easy\, finish 4 mi @ MP by the watch. T
+ ake a gel around 40 and 70 min\nEasy: 8:40-9:20/mi\nMarathon pace (MP): 7:
+ 35/mi (7:26 if 10K <= 41:30)\nWeek 3 · Build · 5K checkpoint\, then push
+ \nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-27
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-27
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Rest + strength
@@ -312,48 +312,48 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-28
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:5 x 1 mi @ T · 9 mi
-DESCRIPTION:2 mi warm-up\, 5 x 1 mi @ T with 1 min jog\, cool down. Start a
- t 7:10\, last two at 7:00\nThreshold (T): 7:00-7:10/mi\nWeek 4 · Build ·
-  Winter break push\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/
- #day=2026-12-29
+DESCRIPTION:Shoe: Adidas Evo SL. 2 mi warm-up\, 5 x 1 mi @ T with 1 min jog
+ \, cool down. Start at 7:10\, last two at 7:00\nThreshold (T): 7:00-7:10/m
+ i\nWeek 4 · Build · Winter break push\nhttps://saftbrooks-sketch.github.
+ io/bcn-marathon-2027/#day=2026-12-29
 CATEGORIES:threshold
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-29
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Medium-long 8 · 8 mi
-DESCRIPTION:Easy 8:40-9:20. Slower is fine after yesterday\nEasy: 8:40-9:20
- /mi\nWeek 4 · Build · Winter break push\nhttps://saftbrooks-sketch.githu
- b.io/bcn-marathon-2027/#day=2026-12-30
+DESCRIPTION:Shoe: Nike Zoom Fly 5. Easy 8:40-9:20. Slower is fine after yes
+ terday\nEasy: 8:40-9:20/mi\nWeek 4 · Build · Winter break push\nhttps://
+ saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-30
 CATEGORIES:medium-long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-30
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:5 mi @ MP · 8 mi
-DESCRIPTION:1.5 mi warm-up\, 5 mi @ MP\, 1.5 mi cool down. Even splits by t
- he watch\nMarathon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 4 · Bu
- ild · Winter break push\nhttps://saftbrooks-sketch.github.io/bcn-marathon
- -2027/#day=2026-12-31
+DESCRIPTION:Shoe: Saucony Endorphin Pro 4. 1.5 mi warm-up\, 5 mi @ MP\, 1.5
+  mi cool down. Even splits by the watch\nMarathon pace (MP): 7:35/mi (7:26
+  if 10K <= 41:30)\nWeek 4 · Build · Winter break push\nhttps://saftbrook
+ s-sketch.github.io/bcn-marathon-2027/#day=2026-12-31
 CATEGORIES:mp
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2026-12-31
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Easy bike or rest
@@ -366,34 +366,36 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-01
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Recovery 5 + strides · 5 mi
-DESCRIPTION:9:15-9:45\, 6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 4 ·
-  Build · Winter break push\nhttps://saftbrooks-sketch.github.io/bcn-marat
- hon-2027/#day=2027-01-02
+DESCRIPTION:Shoe: NB Rebel. 9:15-9:45\, 6 x 20 s strides\nRecovery: 9:15-9:
+ 45/mi\nWeek 4 · Build · Winter break push\nhttps://saftbrooks-sketch.git
+ hub.io/bcn-marathon-2027/#day=2027-01-02
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-02
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Long run 16\, Kaptagat progression · 16 mi
-DESCRIPTION:10 easy\, 3 mi @ MP+15s\, last 3 @ MP. Full race fuelling. The 
- big finish to the winter break block\nEasy: 8:40-9:20/mi\nMarathon pace (M
- P): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 4 · Build · Winter break push\n
- https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-03
+DESCRIPTION:Shoe: Saucony Endorphin Pro 4. Race shoe test 1: note any hot s
+ pots or sore calves. 10 easy\, 3 mi @ MP+15s\, last 3 @ MP. Full race fuel
+ ling. The big finish to the winter break block\nEasy: 8:40-9:20/mi\nMarath
+ on pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 4 · Build · Winter br
+ eak push\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-
+ 01-03
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-03
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Rest + strength
@@ -407,47 +409,48 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-04
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Fartlek 10 x 1 min · 6 mi
-DESCRIPTION:2 mi warm-up\, 10 x 1 min on / 1 min float\, cool down\nFartlek
-  on: 6:45-7:05/mi\, float ~8:30\nWeek 5 · Cutback · Absorb the winter br
- eak block\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027
- -01-05
+DESCRIPTION:Shoe: NB Rebel. 2 mi warm-up\, 10 x 1 min on / 1 min float\, co
+ ol down\nFartlek on: 6:45-7:05/mi\, float ~8:30\nWeek 5 · Cutback · Abso
+ rb the winter break block\nhttps://saftbrooks-sketch.github.io/bcn-maratho
+ n-2027/#day=2027-01-05
 CATEGORIES:fartlek
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-05
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:General aerobic 7 · 7 mi
-DESCRIPTION:Easy 8:40-9:20\nEasy: 8:40-9:20/mi\nWeek 5 · Cutback · Absorb
-  the winter break block\nhttps://saftbrooks-sketch.github.io/bcn-marathon-
- 2027/#day=2027-01-06
+DESCRIPTION:Shoe: NB Rebel. Easy 8:40-9:20\nEasy: 8:40-9:20/mi\nWeek 5 · C
+ utback · Absorb the winter break block\nhttps://saftbrooks-sketch.github.
+ io/bcn-marathon-2027/#day=2027-01-06
 CATEGORIES:easy
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-06
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:3 x 1 mi @ T · 6 mi
-DESCRIPTION:2 mi warm-up\, 3 x 1 mi @ T with 1 min jog\, cool down\nThresho
- ld (T): 7:00-7:10/mi\nWeek 5 · Cutback · Absorb the winter break block\n
- https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-07
+DESCRIPTION:Shoe: Adidas Evo SL. 2 mi warm-up\, 3 x 1 mi @ T with 1 min jog
+ \, cool down\nThreshold (T): 7:00-7:10/mi\nWeek 5 · Cutback · Absorb the
+  winter break block\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027
+ /#day=2027-01-07
 CATEGORIES:threshold
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-07
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Optional easy bike or rest
@@ -460,33 +463,33 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-08
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Recovery 4 · 4 mi
-DESCRIPTION:Very easy\nRecovery: 9:15-9:45/mi\nWeek 5 · Cutback · Absorb 
- the winter break block\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2
- 027/#day=2027-01-09
+DESCRIPTION:Shoe: NB Rebel. Very easy\nRecovery: 9:15-9:45/mi\nWeek 5 · Cu
+ tback · Absorb the winter break block\nhttps://saftbrooks-sketch.github.i
+ o/bcn-marathon-2027/#day=2027-01-09
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-09
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Long run 13 · 13 mi
-DESCRIPTION:Easy 8:40-9:20. Absorb the winter break block\nEasy: 8:40-9:20/
- mi\nWeek 5 · Cutback · Absorb the winter break block\nhttps://saftbrooks
- -sketch.github.io/bcn-marathon-2027/#day=2027-01-10
+DESCRIPTION:Shoe: NB SC Trainer. Easy 8:40-9:20. Absorb the winter break bl
+ ock\nEasy: 8:40-9:20/mi\nWeek 5 · Cutback · Absorb the winter break bloc
+ k\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-10
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-10
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Rest + strength
@@ -500,46 +503,48 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-11
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Kenyan fartlek 20 x 1 min · 8 mi
-DESCRIPTION:2 mi warm-up\, 20 x 1 min on / 1 min float\, cool down\nFartlek
-  on: 6:45-7:05/mi\, float ~8:30\nWeek 6 · Build · Canova specific endura
- nce\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-12
+DESCRIPTION:Shoe: NB Rebel. 2 mi warm-up\, 20 x 1 min on / 1 min float\, co
+ ol down\nFartlek on: 6:45-7:05/mi\, float ~8:30\nWeek 6 · Build · Canova
+  specific endurance\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027
+ /#day=2027-01-12
 CATEGORIES:fartlek
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-12
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Medium-long 10 · 10 mi
-DESCRIPTION:Easy\nEasy: 8:40-9:20/mi\nWeek 6 · Build · Canova specific en
- durance\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-0
- 1-13
+DESCRIPTION:Shoe: Nike Zoom Fly 5. Easy\nEasy: 8:40-9:20/mi\nWeek 6 · Buil
+ d · Canova specific endurance\nhttps://saftbrooks-sketch.github.io/bcn-ma
+ rathon-2027/#day=2027-01-13
 CATEGORIES:medium-long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-13
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Threshold 2 x 3 mi · 9 mi
-DESCRIPTION:2 mi warm-up\, 2 x 3 mi @ T with 3 min jog\, cool down\nThresho
- ld (T): 7:00-7:10/mi\nWeek 6 · Build · Canova specific endurance\nhttps:
- //saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-14
+DESCRIPTION:Shoe: Adidas Evo SL. 2 mi warm-up\, 2 x 3 mi @ T with 3 min jog
+ \, cool down\nThreshold (T): 7:00-7:10/mi\nWeek 6 · Build · Canova speci
+ fic endurance\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=
+ 2027-01-14
 CATEGORIES:threshold
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-14
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Optional easy bike or rest
@@ -552,34 +557,35 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-15
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Recovery 5 + strides · 5 mi
-DESCRIPTION:6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 6 · Build · Ca
- nova specific endurance\nhttps://saftbrooks-sketch.github.io/bcn-marathon-
- 2027/#day=2027-01-16
+DESCRIPTION:Shoe: NB Rebel. 6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 
+ 6 · Build · Canova specific endurance\nhttps://saftbrooks-sketch.github.
+ io/bcn-marathon-2027/#day=2027-01-16
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-16
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Long run 16 with 8 @ MP · 16 mi
-DESCRIPTION:5 easy\, 8 mi @ MP\, 3 easy\nEasy: 8:40-9:20/mi\nMarathon pace 
- (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 6 · Build · Canova specific e
- ndurance\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-
- 01-17
+DESCRIPTION:Shoe: Nike Alphafly 3. Race shoe test 2: compare with the Sauco
+ nys on Jan 3. 5 easy\, 8 mi @ MP\, 3 easy\nEasy: 8:40-9:20/mi\nMarathon pa
+ ce (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 6 · Build · Canova specifi
+ c endurance\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=20
+ 27-01-17
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-17
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Rest + strength
@@ -593,46 +599,48 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-18
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:6 x 1000 m · 8 mi
-DESCRIPTION:2 mi warm-up\, 6 x 1000 m @ I with 2 min jog\, cool down. Pacin
- g practice: first rep at 6:40\, last rep the fastest\nInterval (I): 6:30-6
- :40/mi\nWeek 7 · Build · Hansons MP tempo\nhttps://saftbrooks-sketch.git
- hub.io/bcn-marathon-2027/#day=2027-01-19
+DESCRIPTION:Shoe: Adizero Adios 3. 2 mi warm-up\, 6 x 1000 m @ I with 2 min
+  jog\, cool down. Pacing practice: first rep at 6:40\, last rep the fastes
+ t\nInterval (I): 6:30-6:40/mi\nWeek 7 · Build · Hansons MP tempo\nhttps:
+ //saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-19
 CATEGORIES:intervals
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-19
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Medium-long 11 · 11 mi
-DESCRIPTION:Easy\nEasy: 8:40-9:20/mi\nWeek 7 · Build · Hansons MP tempo\n
- https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-20
+DESCRIPTION:Shoe: Nike Zoom Fly 5. Easy\nEasy: 8:40-9:20/mi\nWeek 7 · Buil
+ d · Hansons MP tempo\nhttps://saftbrooks-sketch.github.io/bcn-marathon-20
+ 27/#day=2027-01-20
 CATEGORIES:medium-long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-20
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Hansons tempo 6 @ MP · 9 mi
-DESCRIPTION:1.5 mi warm-up\, 6 mi @ MP\, 1.5 mi cool down\nMarathon pace (M
- P): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 7 · Build · Hansons MP tempo\nh
- ttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-21
+DESCRIPTION:Shoe: Saucony Endorphin Pro 4. 1.5 mi warm-up\, 6 mi @ MP\, 1.5
+  mi cool down\nMarathon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 7 
+ · Build · Hansons MP tempo\nhttps://saftbrooks-sketch.github.io/bcn-mara
+ thon-2027/#day=2027-01-21
 CATEGORIES:mp
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-21
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Optional easy bike or rest
@@ -645,33 +653,33 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-22
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Recovery 5 + strides · 5 mi
-DESCRIPTION:6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 7 · Build · Ha
- nsons MP tempo\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day
- =2027-01-23
+DESCRIPTION:Shoe: NB Rebel. 6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 
+ 7 · Build · Hansons MP tempo\nhttps://saftbrooks-sketch.github.io/bcn-ma
+ rathon-2027/#day=2027-01-23
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-23
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Long run 18 · 18 mi
-DESCRIPTION:Easy 8:40-9:20\, practise race fuelling\nEasy: 8:40-9:20/mi\nWe
- ek 7 · Build · Hansons MP tempo\nhttps://saftbrooks-sketch.github.io/bcn
- -marathon-2027/#day=2027-01-24
+DESCRIPTION:Shoe: NB SC Trainer. Easy 8:40-9:20\, practise race fuelling\nE
+ asy: 8:40-9:20/mi\nWeek 7 · Build · Hansons MP tempo\nhttps://saftbrooks
+ -sketch.github.io/bcn-marathon-2027/#day=2027-01-24
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-24
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Rest + strength
@@ -685,46 +693,48 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-25
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Kenyan 3-2-1 fartlek x 3 · 7 mi
-DESCRIPTION:2 mi warm-up\, 3 sets of 3 min / 2 min / 1 min hard with 1 min 
- float between\, cool down\nFartlek on: 6:45-7:05/mi\, float ~8:30\nWeek 8 
- · Cutback · 10K checkpoint\nhttps://saftbrooks-sketch.github.io/bcn-mara
- thon-2027/#day=2027-01-26
+DESCRIPTION:Shoe: NB Rebel. 2 mi warm-up\, 3 sets of 3 min / 2 min / 1 min 
+ hard with 1 min float between\, cool down\nFartlek on: 6:45-7:05/mi\, floa
+ t ~8:30\nWeek 8 · Cutback · 10K checkpoint\nhttps://saftbrooks-sketch.gi
+ thub.io/bcn-marathon-2027/#day=2027-01-26
 CATEGORIES:fartlek
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-26
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:General aerobic 8 · 8 mi
-DESCRIPTION:Easy\nEasy: 8:40-9:20/mi\nWeek 8 · Cutback · 10K checkpoint\n
- https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-27
+DESCRIPTION:Shoe: NB Rebel. Easy\nEasy: 8:40-9:20/mi\nWeek 8 · Cutback · 
+ 10K checkpoint\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day
+ =2027-01-27
 CATEGORIES:easy
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-27
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:4 x 1 mi @ T · 7 mi
-DESCRIPTION:2 mi warm-up\, 4 x 1 mi @ T with 1 min jog\, cool down\nThresho
- ld (T): 7:00-7:10/mi\nWeek 8 · Cutback · 10K checkpoint\nhttps://saftbro
- oks-sketch.github.io/bcn-marathon-2027/#day=2027-01-28
+DESCRIPTION:Shoe: Adidas Evo SL. 2 mi warm-up\, 4 x 1 mi @ T with 1 min jog
+ \, cool down\nThreshold (T): 7:00-7:10/mi\nWeek 8 · Cutback · 10K checkp
+ oint\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-2
+ 8
 CATEGORIES:threshold
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-28
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Optional easy bike or rest
@@ -737,36 +747,36 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-29
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Easy 4 + strides · 4 mi
-DESCRIPTION:Shakeout before the 10K\nRecovery: 9:15-9:45/mi\nWeek 8 · Cutb
- ack · 10K checkpoint\nhttps://saftbrooks-sketch.github.io/bcn-marathon-20
- 27/#day=2027-01-30
+DESCRIPTION:Shoe: NB Rebel. Shakeout before the 10K\nRecovery: 9:15-9:45/mi
+ \nWeek 8 · Cutback · 10K checkpoint\nhttps://saftbrooks-sketch.github.io
+ /bcn-marathon-2027/#day=2027-01-30
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-30
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:10K RACE or TIME TRIAL · 9 mi
-DESCRIPTION:2 mi warm-up\, 10K hard\, 1 mi cool down. Target 42:00-43:00. F
- irst km no faster than 4:18 (6:55/mi) by the watch\, hold to 5K\, then pre
- ss. 41:30 or faster: MP 7:26. Up to 43:15: MP 7:35. Slower: MP 7:45\nMarat
- hon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 8 · Cutback · 10K ch
- eckpoint\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-
- 01-31
+DESCRIPTION:Shoe: Nike Vaporfly Next% 2. 2 mi warm-up\, 10K hard\, 1 mi coo
+ l down. Target 42:00-43:00. First km no faster than 4:18 (6:55/mi) by the 
+ watch\, hold to 5K\, then press. 41:30 or faster: MP 7:26. Up to 43:15: MP
+  7:35. Slower: MP 7:45\nMarathon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)
+ \nWeek 8 · Cutback · 10K checkpoint\nhttps://saftbrooks-sketch.github.io
+ /bcn-marathon-2027/#day=2027-01-31
 CATEGORIES:race
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-01-31
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Rest + strength
@@ -780,45 +790,48 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-01
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:4 x 2 km @ 10K pace · 9 mi
-DESCRIPTION:2 mi warm-up\, 4 x 2 km @ your new 10K pace with 3 min jog\, co
- ol down\nInterval (I): 6:30-6:40/mi\nWeek 9 · Peak · Specific block\nhtt
- ps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-02
+DESCRIPTION:Shoe: Adizero Adios 3. 2 mi warm-up\, 4 x 2 km @ your new 10K p
+ ace with 3 min jog\, cool down\nInterval (I): 6:30-6:40/mi\nWeek 9 · Peak
+  · Specific block\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/
+ #day=2027-02-02
 CATEGORIES:intervals
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-02
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Medium-long 11 · 11 mi
-DESCRIPTION:Easy\nEasy: 8:40-9:20/mi\nWeek 9 · Peak · Specific block\nhtt
- ps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-03
+DESCRIPTION:Shoe: Nike Zoom Fly 5. Easy\nEasy: 8:40-9:20/mi\nWeek 9 · Peak
+  · Specific block\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/
+ #day=2027-02-03
 CATEGORIES:medium-long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-03
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:7 @ MP · 9 mi
-DESCRIPTION:1 mi warm-up\, 7 mi @ MP\, 1 mi cool down\nMarathon pace (MP): 
- 7:35/mi (7:26 if 10K <= 41:30)\nWeek 9 · Peak · Specific block\nhttps://
- saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-04
+DESCRIPTION:Shoe: Saucony Endorphin Pro 4. 1 mi warm-up\, 7 mi @ MP\, 1 mi 
+ cool down\nMarathon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 9 · P
+ eak · Specific block\nhttps://saftbrooks-sketch.github.io/bcn-marathon-20
+ 27/#day=2027-02-04
 CATEGORIES:mp
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-04
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Optional easy bike or rest
@@ -831,33 +844,34 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-05
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Recovery 5 + strides · 5 mi
-DESCRIPTION:6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 9 · Peak · Spe
- cific block\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=20
- 27-02-06
+DESCRIPTION:Shoe: NB Rebel. 6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 
+ 9 · Peak · Specific block\nhttps://saftbrooks-sketch.github.io/bcn-marat
+ hon-2027/#day=2027-02-06
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-06
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Long run 20\, progression · 20 mi
-DESCRIPTION:16 easy\, last 4 @ MP\nEasy: 8:40-9:20/mi\nMarathon pace (MP): 
- 7:35/mi (7:26 if 10K <= 41:30)\nWeek 9 · Peak · Specific block\nhttps://
- saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-07
+DESCRIPTION:Shoe: NB SC Trainer. 16 easy\, last 4 @ MP\nEasy: 8:40-9:20/mi\
+ nMarathon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 9 · Peak · Spe
+ cific block\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=20
+ 27-02-07
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-07
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Rest + strength
@@ -871,46 +885,47 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-08
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Kenyan long fartlek 12 x 2 min · 9 mi
-DESCRIPTION:2 mi warm-up\, 12 x 2 min on / 1 min float\, cool down\nFartlek
-  on: 6:45-7:05/mi\, float ~8:30\nWeek 10 · Peak · Key marathon pace test
- \nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-09
+DESCRIPTION:Shoe: NB Rebel. 2 mi warm-up\, 12 x 2 min on / 1 min float\, co
+ ol down\nFartlek on: 6:45-7:05/mi\, float ~8:30\nWeek 10 · Peak · Key ma
+ rathon pace test\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#d
+ ay=2027-02-09
 CATEGORIES:fartlek
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-09
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Medium-long 12 · 12 mi
-DESCRIPTION:Easy\nEasy: 8:40-9:20/mi\nWeek 10 · Peak · Key marathon pace 
- test\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-1
- 0
+DESCRIPTION:Shoe: Nike Zoom Fly 5. Easy\nEasy: 8:40-9:20/mi\nWeek 10 · Pea
+ k · Key marathon pace test\nhttps://saftbrooks-sketch.github.io/bcn-marat
+ hon-2027/#day=2027-02-10
 CATEGORIES:medium-long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-10
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:General aerobic 8 · 8 mi
-DESCRIPTION:Easy 8:40-9:20. Save your legs for Sunday's marathon pace run\n
- Easy: 8:40-9:20/mi\nWeek 10 · Peak · Key marathon pace test\nhttps://saf
- tbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-11
+DESCRIPTION:Shoe: NB Rebel. Easy 8:40-9:20. Save your legs for Sunday's mar
+ athon pace run\nEasy: 8:40-9:20/mi\nWeek 10 · Peak · Key marathon pace t
+ est\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-11
 CATEGORIES:easy
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-11
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Optional easy bike or rest
@@ -923,35 +938,36 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-12
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Recovery 5 + strides · 5 mi
-DESCRIPTION:6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 10 · Peak · Ke
- y marathon pace test\nhttps://saftbrooks-sketch.github.io/bcn-marathon-202
- 7/#day=2027-02-13
+DESCRIPTION:Shoe: NB Rebel. 6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 
+ 10 · Peak · Key marathon pace test\nhttps://saftbrooks-sketch.github.io/
+ bcn-marathon-2027/#day=2027-02-13
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-13
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Long run 18 with 12 @ MP · 18 mi
-DESCRIPTION:4 easy\, 12 mi @ MP\, 2 easy. Full race fuelling and kit. The k
- ey test: if you cannot hold MP evenly\, start the race at 7:45\nEasy: 8:40
- -9:20/mi\nMarathon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 10 · P
- eak · Key marathon pace test\nhttps://saftbrooks-sketch.github.io/bcn-mar
- athon-2027/#day=2027-02-14
+DESCRIPTION:Shoe: Nike Alphafly 3. Race shoe rehearsal. Swap to the Saucony
+ s if they won the test. 4 easy\, 12 mi @ MP\, 2 easy. Full race fuelling a
+ nd kit. The key test: if you cannot hold MP evenly\, start the race at 7:4
+ 5\nEasy: 8:40-9:20/mi\nMarathon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\
+ nWeek 10 · Peak · Key marathon pace test\nhttps://saftbrooks-sketch.gith
+ ub.io/bcn-marathon-2027/#day=2027-02-14
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-14
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Rest + strength
@@ -965,45 +981,46 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-15
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-16@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:6 x 1 mi @ T · 9 mi
-DESCRIPTION:2 mi warm-up\, 6 x 1 mi @ T with 1 min jog\, cool down\nThresho
- ld (T): 7:00-7:10/mi\nWeek 11 · Peak · Peak week\nhttps://saftbrooks-ske
- tch.github.io/bcn-marathon-2027/#day=2027-02-16
+DESCRIPTION:Shoe: Adidas Evo SL. 2 mi warm-up\, 6 x 1 mi @ T with 1 min jog
+ \, cool down\nThreshold (T): 7:00-7:10/mi\nWeek 11 · Peak · Peak week\nh
+ ttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-16
 CATEGORIES:threshold
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-16
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Medium-long 12 · 12 mi
-DESCRIPTION:Easy\nEasy: 8:40-9:20/mi\nWeek 11 · Peak · Peak week\nhttps:/
- /saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-17
+DESCRIPTION:Shoe: Nike Zoom Fly 5. Easy\nEasy: 8:40-9:20/mi\nWeek 11 · Pea
+ k · Peak week\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day
+ =2027-02-17
 CATEGORIES:medium-long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-17
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:General aerobic 8 + strides · 8 mi
-DESCRIPTION:Easy\, 8 x 20 s strides\nEasy: 8:40-9:20/mi\nWeek 11 · Peak ·
-  Peak week\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=202
- 7-02-18
+DESCRIPTION:Shoe: NB Rebel. Easy\, 8 x 20 s strides\nEasy: 8:40-9:20/mi\nWe
+ ek 11 · Peak · Peak week\nhttps://saftbrooks-sketch.github.io/bcn-marath
+ on-2027/#day=2027-02-18
 CATEGORIES:easy
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-18
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Optional easy bike or rest
@@ -1016,33 +1033,34 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-19
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Recovery 5 · 5 mi
-DESCRIPTION:Very easy\nRecovery: 9:15-9:45/mi\nWeek 11 · Peak · Peak week
- \nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-20
+DESCRIPTION:Shoe: NB Rebel. Very easy\nRecovery: 9:15-9:45/mi\nWeek 11 · P
+ eak · Peak week\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#d
+ ay=2027-02-20
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-20
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Long run 23 (longest) · 23 mi
-DESCRIPTION:Easy throughout\, 8:50-9:20. Last 3 mi steady only if you feel 
- good. Full race fuelling every 25-30 min\nEasy: 8:40-9:20/mi\nWeek 11 · P
- eak · Peak week\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#d
- ay=2027-02-21
+DESCRIPTION:Shoe: NB SC Trainer. Easy throughout\, 8:50-9:20. Last 3 mi ste
+ ady only if you feel good. Full race fuelling every 25-30 min\nEasy: 8:40-
+ 9:20/mi\nWeek 11 · Peak · Peak week\nhttps://saftbrooks-sketch.github.io
+ /bcn-marathon-2027/#day=2027-02-21
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-21
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Rest + strength
@@ -1056,47 +1074,49 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-22
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Easy 7 · 7 mi
-DESCRIPTION:Very easy\, two days after the 23. Slower than 9:20 is fine\nEa
- sy: 8:40-9:20/mi\nWeek 12 · Peak · Recover from the 23\, last MP long ru
- n\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-23
+DESCRIPTION:Shoe: NB Rebel. Very easy\, two days after the 23. Slower than 
+ 9:20 is fine\nEasy: 8:40-9:20/mi\nWeek 12 · Peak · Recover from the 23\,
+  last MP long run\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#
+ day=2027-02-23
 CATEGORIES:easy
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-23
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Medium-long 11 · 11 mi
-DESCRIPTION:Easy\nEasy: 8:40-9:20/mi\nWeek 12 · Peak · Recover from the 2
- 3\, last MP long run\nhttps://saftbrooks-sketch.github.io/bcn-marathon-202
- 7/#day=2027-02-24
+DESCRIPTION:Shoe: Nike Zoom Fly 5. Easy\nEasy: 8:40-9:20/mi\nWeek 12 · Pea
+ k · Recover from the 23\, last MP long run\nhttps://saftbrooks-sketch.git
+ hub.io/bcn-marathon-2027/#day=2027-02-24
 CATEGORIES:medium-long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-24
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:4 x 1 mi @ T · 7 mi
-DESCRIPTION:2 mi warm-up\, 4 x 1 mi @ T with 1 min jog\, cool down. Skip th
- e reps and run easy if the 23 is still in your legs\nThreshold (T): 7:00-7
- :10/mi\nWeek 12 · Peak · Recover from the 23\, last MP long run\nhttps:/
- /saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-25
+DESCRIPTION:Shoe: Adidas Evo SL. 2 mi warm-up\, 4 x 1 mi @ T with 1 min jog
+ \, cool down. Skip the reps and run easy if the 23 is still in your legs\n
+ Threshold (T): 7:00-7:10/mi\nWeek 12 · Peak · Recover from the 23\, last
+  MP long run\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2
+ 027-02-25
 CATEGORIES:threshold
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-25
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Optional easy bike or rest
@@ -1109,34 +1129,35 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-26
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Recovery 5 + strides · 5 mi
-DESCRIPTION:6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 12 · Peak · Re
- cover from the 23\, last MP long run\nhttps://saftbrooks-sketch.github.io/
- bcn-marathon-2027/#day=2027-02-27
+DESCRIPTION:Shoe: NB Rebel. 6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 
+ 12 · Peak · Recover from the 23\, last MP long run\nhttps://saftbrooks-s
+ ketch.github.io/bcn-marathon-2027/#day=2027-02-27
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-27
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Long run 16 with 8 @ MP · 16 mi
-DESCRIPTION:5 easy\, 8 mi @ MP\, 3 easy. Dress rehearsal: race kit\, shoes\
- , breakfast and gels\nEasy: 8:40-9:20/mi\nMarathon pace (MP): 7:35/mi (7:2
- 6 if 10K <= 41:30)\nWeek 12 · Peak · Recover from the 23\, last MP long 
- run\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-28
+DESCRIPTION:Shoe: Nike Alphafly 3. Or the Sauconys if they won the test. 5 
+ easy\, 8 mi @ MP\, 3 easy. Dress rehearsal: race kit\, shoes\, breakfast a
+ nd gels\nEasy: 8:40-9:20/mi\nMarathon pace (MP): 7:35/mi (7:26 if 10K <= 4
+ 1:30)\nWeek 12 · Peak · Recover from the 23\, last MP long run\nhttps://
+ saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-28
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-02-28
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Rest + strength
@@ -1150,45 +1171,47 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-01
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:4 x 1 mi @ T · 7 mi
-DESCRIPTION:2 mi warm-up\, 4 x 1 mi @ T with 1 min jog\, cool down\nThresho
- ld (T): 7:00-7:10/mi\nWeek 13 · Taper · Taper\nhttps://saftbrooks-sketch
- .github.io/bcn-marathon-2027/#day=2027-03-02
+DESCRIPTION:Shoe: Adidas Evo SL. 2 mi warm-up\, 4 x 1 mi @ T with 1 min jog
+ \, cool down\nThreshold (T): 7:00-7:10/mi\nWeek 13 · Taper · Taper\nhttp
+ s://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-02
 CATEGORIES:threshold
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-02
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:General aerobic 9 · 9 mi
-DESCRIPTION:Easy\nEasy: 8:40-9:20/mi\nWeek 13 · Taper · Taper\nhttps://sa
- ftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-03
+DESCRIPTION:Shoe: NB Rebel. Easy\nEasy: 8:40-9:20/mi\nWeek 13 · Taper · T
+ aper\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-0
+ 3
 CATEGORIES:easy
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-03
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:4 @ MP · 7 mi
-DESCRIPTION:1.5 mi warm-up\, 4 mi @ MP\, 1.5 mi cool down\nMarathon pace (M
- P): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 13 · Taper · Taper\nhttps://saf
- tbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-04
+DESCRIPTION:Shoe: Saucony Endorphin Pro 4. 1.5 mi warm-up\, 4 mi @ MP\, 1.5
+  mi cool down\nMarathon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 13
+  · Taper · Taper\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/
+ #day=2027-03-04
 CATEGORIES:mp
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-04
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Rest
@@ -1200,33 +1223,33 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-05
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Recovery 4 + strides · 4 mi
-DESCRIPTION:6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 13 · Taper · T
- aper\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-0
- 6
+DESCRIPTION:Shoe: NB Rebel. 6 x 20 s strides\nRecovery: 9:15-9:45/mi\nWeek 
+ 13 · Taper · Taper\nhttps://saftbrooks-sketch.github.io/bcn-marathon-202
+ 7/#day=2027-03-06
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-06
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Long run 12\, last 3 @ MP · 12 mi
-DESCRIPTION:9 easy\, 3 @ MP\nEasy: 8:40-9:20/mi\nMarathon pace (MP): 7:35/m
- i (7:26 if 10K <= 41:30)\nWeek 13 · Taper · Taper\nhttps://saftbrooks-sk
- etch.github.io/bcn-marathon-2027/#day=2027-03-07
+DESCRIPTION:Shoe: NB SC Trainer. 9 easy\, 3 @ MP\nEasy: 8:40-9:20/mi\nMarat
+ hon pace (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 13 · Taper · Taper\n
+ https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-07
 CATEGORIES:long
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-07
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-08@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Rest + strength
@@ -1238,45 +1261,47 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-08
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-09@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Dress rehearsal 2 @ MP · 7 mi
-DESCRIPTION:2 mi warm-up\, 2 mi @ MP\, cool down\nMarathon pace (MP): 7:35/
- mi (7:26 if 10K <= 41:30)\nWeek 14 · Race · Race week\nhttps://saftbrook
- s-sketch.github.io/bcn-marathon-2027/#day=2027-03-09
+DESCRIPTION:Shoe: Nike Alphafly 3. Or the Sauconys if they won the test. 2 
+ mi warm-up\, 2 mi @ MP\, cool down\nMarathon pace (MP): 7:35/mi (7:26 if 1
+ 0K <= 41:30)\nWeek 14 · Race · Race week\nhttps://saftbrooks-sketch.gith
+ ub.io/bcn-marathon-2027/#day=2027-03-09
 CATEGORIES:mp
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-09
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Easy 5 · 5 mi
-DESCRIPTION:Easy\, carb loading starts Thursday\nEasy: 8:40-9:20/mi\nWeek 1
- 4 · Race · Race week\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2
- 027/#day=2027-03-10
+DESCRIPTION:Shoe: NB Rebel. Easy\, carb loading starts Thursday\nEasy: 8:40
+ -9:20/mi\nWeek 14 · Race · Race week\nhttps://saftbrooks-sketch.github.i
+ o/bcn-marathon-2027/#day=2027-03-10
 CATEGORIES:easy
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-10
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Easy 4 + 4 strides · 4 mi
-DESCRIPTION:Easy\nEasy: 8:40-9:20/mi\nWeek 14 · Race · Race week\nhttps:/
- /saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-11
+DESCRIPTION:Shoe: NB Rebel. Easy\nEasy: 8:40-9:20/mi\nWeek 14 · Race · Ra
+ ce week\nhttps://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-0
+ 3-11
 CATEGORIES:easy
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-11
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Rest
@@ -1288,27 +1313,28 @@ URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-12
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Shakeout 3 + strides · 3 mi
-DESCRIPTION:In Barcelona if travelling. 4 x 20 s strides\nRecovery: 9:15-9:
- 45/mi\nWeek 14 · Race · Race week\nhttps://saftbrooks-sketch.github.io/b
- cn-marathon-2027/#day=2027-03-13
+DESCRIPTION:Shoe: NB Rebel. In Barcelona if travelling. 4 x 20 s strides\nR
+ ecovery: 9:15-9:45/mi\nWeek 14 · Race · Race week\nhttps://saftbrooks-sk
+ etch.github.io/bcn-marathon-2027/#day=2027-03-13
 CATEGORIES:recovery
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-13
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-14@bcn-marathon-2027
-DTSTAMP:20261222T194000Z
+DTSTAMP:20261224T141000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:RACE DAY: Zurich Marato de Barcelona · 26.2 mi
-DESCRIPTION:First 5K at MP+5s (7:40/mi\, 4:46/km) by the watch\, even if it
-  feels too easy. Settle into MP (4:43/km)\, push from 20 mi\nMarathon pace
-  (MP): 7:35/mi (7:26 if 10K <= 41:30)\nWeek 14 · Race · Race week\nhttps
- ://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-14
+DESCRIPTION:Shoe: Nike Alphafly 3. Or the Sauconys if they won the test. Fi
+ rst 5K at MP+5s (7:40/mi\, 4:46/km) by the watch\, even if it feels too ea
+ sy. Settle into MP (4:43/km)\, push from 20 mi\nMarathon pace (MP): 7:35/m
+ i (7:26 if 10K <= 41:30)\nWeek 14 · Race · Race week\nhttps://saftbrooks
+ -sketch.github.io/bcn-marathon-2027/#day=2027-03-14
 CATEGORIES:race
 TRANSP:TRANSPARENT
 URL:https://saftbrooks-sketch.github.io/bcn-marathon-2027/#day=2027-03-14
